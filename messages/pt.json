@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "Pesquisa de voos",
+    "subtitle": "Encontre as melhores tarifas e reserve com confiança",
+    "themeLight": "Mudar para modo claro",
+    "themeDark": "Mudar para modo escuro"
+  },
+  "searchForm": {
+    "from": "De",
+    "to": "Para",
+    "departure": "Partida",
+    "returnOptional": "Volta (opcional)",
+    "passengers": "Passageiros",
+    "placeholderOrigin": "ex. GRU",
+    "placeholderDest": "ex. GIG",
+    "searchFlights": "Pesquisar voos",
+    "searching": "Pesquisando..."
+  },
+  "filters": {
+    "title": "Filtros",
+    "stops": "Paradas",
+    "priceRange": "Faixa de preço",
+    "airlines": "Companhias aéreas",
+    "nonStop": "Direto",
+    "oneStop": "1 parada",
+    "twoStops": "2 paradas",
+    "min": "Mín",
+    "max": "Máx"
+  },
+  "subFilters": {
+    "sort": "Ordenar",
+    "duration": "Duração",
+    "time": "Horário",
+    "priceLowHigh": "Preço: menor → maior",
+    "priceHighLow": "Preço: maior → menor",
+    "durationShortest": "Duração: mais curto",
+    "durationLongest": "Duração: mais longo",
+    "departureEarliest": "Partida: mais cedo",
+    "departureLatest": "Partida: mais tarde",
+    "all": "Todos",
+    "under2h": "Menos de 2h",
+    "twoTo4h": "2–4h",
+    "over4h": "Mais de 4h",
+    "morning": "Manhã",
+    "afternoon": "Tarde",
+    "evening": "Noite",
+    "night": "Madrugada"
+  },
+  "results": {
+    "title": "Resultados",
+    "noFlightsMatch": "Nenhum voo corresponde aos filtros.",
+    "tryAdjusting": "Ajuste paradas, preço ou companhias.",
+    "nothingFound": "Nada encontrado com os dados informados.",
+    "tryDifferent": "Tente outra origem, destino ou datas."
+  },
+  "flightCard": {
+    "perPerson": "por pessoa",
+    "viewDetails": "Ver detalhes →",
+    "nonStop": "Direto",
+    "stops": "{count} parada",
+    "stops_plural": "{count} paradas"
+  },
+  "modal": {
+    "close": "Fechar",
+    "departure": "Partida",
+    "arrival": "Chegada",
+    "origin": "Origem",
+    "destination": "Destino",
+    "stopDetails": "Detalhes das paradas",
+    "thisFlightHas": "Este voo tem {count} parada. Você trocará de avião {times}.",
+    "thisFlightHas_plural": "Este voo tem {count} paradas. Você trocará de avião {times}.",
+    "selectFlight": "Selecionar este voo",
+    "price": "Preço",
+    "duration": "Duração",
+    "stops": "Paradas",
+    "airline": "Companhia aérea",
+    "layover": "Escala"
+  },
+  "graph": {
+    "priceTrends": "Tendência de preços",
+    "flightOption": "Opção de voo",
+    "price": "Preço",
+    "option": "Opção"
+  },
+  "success": {
+    "foundFlights": "Encontrado {count} voo.",
+    "foundFlights_plural": "Encontrados {count} voos.",
+    "noFlightsFound": "Pesquisa concluída. Nenhum voo encontrado."
+  },
+  "notifications": {
+    "errorTitle": "Erro Amadeus",
+    "successTitle": "Sucesso",
+    "dismiss": "Fechar"
+  },
+  "language": "Idioma"
+}

@@ -1,6 +1,7 @@
 'use client'
 
 import { Plane, Clock, MapPin } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 import { Flight } from '@/types'
 
 interface FlightCardProps {
@@ -9,6 +10,8 @@ interface FlightCardProps {
 }
 
 export default function FlightCard({ flight, onSelect }: FlightCardProps) {
+  const t = useTranslations('flightCard')
+  const stopsLabel = flight.stops === 0 ? t('nonStop') : t('stops', { count: flight.stops })
   return (
     <button
       type="button"
@@ -34,7 +37,7 @@ export default function FlightCard({ flight, onSelect }: FlightCardProps) {
               </span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-              {flight.stops === 0 ? 'Non-stop' : `${flight.stops} stop${flight.stops > 1 ? 's' : ''}`}
+              {stopsLabel}
             </p>
           </div>
         </div>
@@ -44,10 +47,10 @@ export default function FlightCard({ flight, onSelect }: FlightCardProps) {
               ${flight.price}
               <span className="text-sm font-normal text-slate-500 dark:text-slate-400 ml-0.5">{flight.currency}</span>
             </p>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">per person</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{t('perPerson')}</p>
           </div>
           <span className="hidden sm:inline text-slate-400 dark:text-slate-500 group-hover:text-sky-500 group-hover:translate-x-1 transition-all duration-300">
-            View details →
+            {t('viewDetails')}
           </span>
         </div>
       </div>

@@ -1,6 +1,7 @@
 'use client'
 
 import { SlidersHorizontal, Check } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 import { Flight, Filters } from '@/types'
 
 function AnimatedCheckbox({
@@ -32,6 +33,7 @@ interface FiltersProps {
 }
 
 export default function FiltersComponent({ flights, filters, onFiltersChange }: FiltersProps) {
+  const t = useTranslations('filters')
   const allAirlines = Array.from(new Set(flights.map(f => f.airline)))
 
   const handleStopChange = (stop: number, checked: boolean) => {
@@ -67,11 +69,11 @@ export default function FiltersComponent({ flights, filters, onFiltersChange }: 
         <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-sky-100 dark:bg-sky-900/40 text-sky-600 dark:text-sky-400 transition-transform duration-200 hover:scale-110">
           <SlidersHorizontal className="h-4 w-4" />
         </span>
-        Filters
+        {t('title')}
       </h3>
 
       <div className="mb-5">
-        <h4 className="font-medium text-slate-700 dark:text-slate-300 mb-2 text-sm">Stops</h4>
+        <h4 className="font-medium text-slate-700 dark:text-slate-300 mb-2 text-sm">{t('stops')}</h4>
         <div className="space-y-1.5">
           {[0, 1, 2].map(stop => (
             <label key={stop} className="flex items-center gap-2 cursor-pointer rounded-lg px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors duration-200">
@@ -80,15 +82,17 @@ export default function FiltersComponent({ flights, filters, onFiltersChange }: 
                 checked={filters.stops.includes(stop)}
                 onChange={(checked) => handleStopChange(stop, checked)}
               />
-              <span className="text-slate-700 dark:text-slate-300 select-none">{stop === 0 ? 'Non-stop' : `${stop} stop${stop > 1 ? 's' : ''}`}</span>
+              <span className="text-slate-700 dark:text-slate-300 select-none">
+                {stop === 0 ? t('nonStop') : stop === 1 ? t('oneStop') : t('twoStops')}
+              </span>
             </label>
           ))}
         </div>
       </div>
 
       <div className="mb-5">
-        <h4 className="font-medium text-slate-700 dark:text-slate-300 mb-2 text-sm">Price range</h4>
-        <p className="text-xs text-slate-500 dark:text-slate-400 mb-1">Min: ${filters.priceRange[0]}</p>
+        <h4 className="font-medium text-slate-700 dark:text-slate-300 mb-2 text-sm">{t('priceRange')}</h4>
+        <p className="text-xs text-slate-500 dark:text-slate-400 mb-1">{t('min')}: ${filters.priceRange[0]}</p>
         <input
           type="range"
           min={minPrice}
@@ -97,7 +101,7 @@ export default function FiltersComponent({ flights, filters, onFiltersChange }: 
           onChange={(e) => handleMinPriceChange(Number(e.target.value))}
           className="w-full h-2 rounded-lg appearance-none bg-slate-200 dark:bg-slate-600 accent-sky-600 transition-opacity duration-200 hover:opacity-90"
         />
-        <p className="text-xs text-slate-500 dark:text-slate-400 mb-1 mt-2">Max: ${filters.priceRange[1]}</p>
+        <p className="text-xs text-slate-500 dark:text-slate-400 mb-1 mt-2">{t('max')}: ${filters.priceRange[1]}</p>
         <input
           type="range"
           min={minPrice}
@@ -113,7 +117,7 @@ export default function FiltersComponent({ flights, filters, onFiltersChange }: 
       </div>
 
       <div>
-        <h4 className="font-medium text-slate-700 dark:text-slate-300 mb-2 text-sm">Airlines</h4>
+        <h4 className="font-medium text-slate-700 dark:text-slate-300 mb-2 text-sm">{t('airlines')}</h4>
         <div className="max-h-40 overflow-y-auto space-y-1.5">
           {allAirlines.map(airline => (
             <label key={airline} className="flex items-center gap-2 cursor-pointer rounded-lg px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors duration-200">

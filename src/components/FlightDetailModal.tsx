@@ -11,6 +11,7 @@ import {
   Building2,
   Layers,
 } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 import { Flight } from '@/types'
 
 interface FlightDetailModalProps {
@@ -19,6 +20,8 @@ interface FlightDetailModalProps {
 }
 
 export default function FlightDetailModal({ flight, onClose }: FlightDetailModalProps) {
+  const t = useTranslations('modal')
+  const tCard = useTranslations('flightCard')
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
     if (flight) {
@@ -32,6 +35,8 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
   }, [flight, onClose])
 
   if (!flight) return null
+
+  const stopsLabel = flight.stops === 0 ? tCard('nonStop') : tCard('stops', { count: flight.stops })
 
   return (
     <div
@@ -52,7 +57,7 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
             type="button"
             onClick={onClose}
             className="absolute right-4 top-4 rounded-full p-2 text-white/90 hover:bg-white/20 hover:scale-110 active:scale-95 transition-all duration-200"
-            aria-label="Close"
+            aria-label={t('close')}
           >
             <X className="h-5 w-5" />
           </button>
@@ -74,11 +79,11 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
           <div className="rounded-xl bg-slate-50 dark:bg-slate-800/50 p-4 border border-slate-100 dark:border-slate-700">
             <div className="flex items-center justify-between gap-4">
               <div className="text-center min-w-0 flex-1">
-                <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">Departure</p>
+                <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">{t('departure')}</p>
                 <p className="text-2xl font-bold text-slate-800 dark:text-slate-100 tabular-nums">{flight.departureTime}</p>
                 <div className="flex items-center justify-center gap-1 mt-1 text-slate-600 dark:text-slate-400">
                   <MapPin className="h-3.5 w-3.5" />
-                  <span className="text-sm">Origin</span>
+                  <span className="text-sm">{t('origin')}</span>
                 </div>
               </div>
               <div className="flex-1 flex flex-col items-center px-2">
@@ -88,11 +93,11 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
                 <div className="h-px w-full max-w-[60px] bg-slate-200 dark:bg-slate-600 my-1" />
               </div>
               <div className="text-center min-w-0 flex-1">
-                <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">Arrival</p>
+                <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">{t('arrival')}</p>
                 <p className="text-2xl font-bold text-slate-800 dark:text-slate-100 tabular-nums">{flight.arrivalTime}</p>
                 <div className="flex items-center justify-center gap-1 mt-1 text-slate-600 dark:text-slate-400">
                   <MapPin className="h-3.5 w-3.5" />
-                  <span className="text-sm">Destination</span>
+                  <span className="text-sm">{t('destination')}</span>
                 </div>
               </div>
             </div>
@@ -103,22 +108,25 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
             <div className="rounded-xl bg-amber-50 dark:bg-amber-900/20 p-4 border border-amber-200/80 dark:border-amber-800/50">
               <h4 className="font-semibold text-amber-900 dark:text-amber-200 mb-2 flex items-center gap-2">
                 <Layers className="h-4 w-4" />
-                Stop details
+                {t('stopDetails')}
               </h4>
               <p className="text-sm text-amber-800 dark:text-amber-300/90 mb-3">
-                This flight has <strong>{flight.stops} stop{flight.stops > 1 ? 's' : ''}</strong> (layover{flight.stops > 1 ? 's' : ''}). You will change planes {flight.stops === 1 ? 'once' : `${flight.stops} times`} before reaching your destination.
+                {t(flight.stops === 1 ? 'thisFlightHas' : 'thisFlightHas_plural', {
+                  count: flight.stops,
+                  times: flight.stops === 1 ? 'once' : String(flight.stops),
+                })}
               </p>
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="inline-flex items-center rounded-lg bg-amber-200/60 dark:bg-amber-800/40 px-2.5 py-1 text-xs font-medium text-amber-900 dark:text-amber-200">
-                  Departure {flight.departureTime}
+                  {t('departure')} {flight.departureTime}
                 </span>
                 {Array.from({ length: flight.stops }).map((_, i) => (
                   <span key={i} className="inline-flex items-center rounded-lg bg-slate-200 dark:bg-slate-600 px-2.5 py-1 text-xs font-medium text-slate-700 dark:text-slate-300">
-                    Layover {i + 1}
+                    {t('layover')} {i + 1}
                   </span>
                 ))}
                 <span className="inline-flex items-center rounded-lg bg-amber-200/60 dark:bg-amber-800/40 px-2.5 py-1 text-xs font-medium text-amber-900 dark:text-amber-200">
-                  Arrival {flight.arrivalTime}
+                  {t('arrival')} {flight.arrivalTime}
                 </span>
               </div>
             </div>
@@ -131,7 +139,7 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
                 <DollarSign className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">Price</p>
+                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{t('price')}</p>
                 <p className="text-lg font-bold text-slate-800 dark:text-slate-100">{flight.currency} {flight.price.toFixed(2)}</p>
               </div>
             </div>
@@ -140,7 +148,7 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
                 <Clock className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">Duration</p>
+                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{t('duration')}</p>
                 <p className="text-lg font-semibold text-slate-800 dark:text-slate-100">{flight.duration}</p>
               </div>
             </div>
@@ -149,9 +157,9 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
                 <Hash className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">Stops</p>
+                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{t('stops')}</p>
                 <p className="text-lg font-semibold text-slate-800 dark:text-slate-100">
-                  {flight.stops === 0 ? 'Non-stop' : `${flight.stops} stop${flight.stops > 1 ? 's' : ''}`}
+                  {stopsLabel}
                 </p>
               </div>
             </div>
@@ -160,7 +168,7 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
                 <Building2 className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">Airline</p>
+                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{t('airline')}</p>
                 <p className="text-lg font-semibold text-slate-800 dark:text-slate-100 truncate">{flight.airline}</p>
               </div>
             </div>
@@ -172,14 +180,14 @@ export default function FlightDetailModal({ flight, onClose }: FlightDetailModal
               type="button"
               className="flex-1 rounded-xl bg-gradient-to-r from-sky-600 to-blue-600 dark:from-sky-500 dark:to-blue-600 py-3.5 px-4 font-semibold text-white shadow-lg shadow-sky-500/25 hover:from-sky-500 hover:to-blue-500 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
             >
-              Select this flight
+              {t('selectFlight')}
             </button>
             <button
               type="button"
               onClick={onClose}
               className="rounded-xl border border-slate-200 dark:border-slate-600 py-3.5 px-4 font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
             >
-              Close
+              {t('close')}
             </button>
           </div>
         </div>

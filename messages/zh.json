@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "航班搜索",
+    "subtitle": "查找最优惠票价，放心预订",
+    "themeLight": "切换到浅色模式",
+    "themeDark": "切换到深色模式"
+  },
+  "searchForm": {
+    "from": "出发地",
+    "to": "目的地",
+    "departure": "出发日期",
+    "returnOptional": "返程（可选）",
+    "passengers": "乘客人数",
+    "placeholderOrigin": "如：PVG",
+    "placeholderDest": "如：PEK",
+    "searchFlights": "搜索航班",
+    "searching": "搜索中..."
+  },
+  "filters": {
+    "title": "筛选",
+    "stops": "经停",
+    "priceRange": "价格范围",
+    "airlines": "航空公司",
+    "nonStop": "直飞",
+    "oneStop": "1次经停",
+    "twoStops": "2次经停",
+    "min": "最低",
+    "max": "最高"
+  },
+  "subFilters": {
+    "sort": "排序",
+    "duration": "时长",
+    "time": "时段",
+    "priceLowHigh": "价格：低→高",
+    "priceHighLow": "价格：高→低",
+    "durationShortest": "时长：最短",
+    "durationLongest": "时长：最长",
+    "departureEarliest": "出发：最早",
+    "departureLatest": "出发：最晚",
+    "all": "全部",
+    "under2h": "2小时内",
+    "twoTo4h": "2–4小时",
+    "over4h": "4小时以上",
+    "morning": "早晨",
+    "afternoon": "下午",
+    "evening": "傍晚",
+    "night": "夜间"
+  },
+  "results": {
+    "title": "搜索结果",
+    "noFlightsMatch": "没有符合筛选条件的航班。",
+    "tryAdjusting": "请调整经停、价格或航空公司。",
+    "nothingFound": "未找到符合条件的航班。",
+    "tryDifferent": "请尝试其他出发地、目的地或日期。"
+  },
+  "flightCard": {
+    "perPerson": "每人",
+    "viewDetails": "查看详情 →",
+    "nonStop": "直飞",
+    "stops": "{count}次经停",
+    "stops_plural": "{count}次经停"
+  },
+  "modal": {
+    "close": "关闭",
+    "departure": "出发",
+    "arrival": "到达",
+    "origin": "出发地",
+    "destination": "目的地",
+    "stopDetails": "经停详情",
+    "thisFlightHas": "该航班经停{count}次。您将换乘{times}次。",
+    "thisFlightHas_plural": "该航班经停{count}次。您将换乘{times}次。",
+    "selectFlight": "选择此航班",
+    "price": "价格",
+    "duration": "时长",
+    "stops": "经停",
+    "airline": "航空公司",
+    "layover": "经停"
+  },
+  "graph": {
+    "priceTrends": "价格趋势",
+    "flightOption": "航班选项",
+    "price": "价格",
+    "option": "选项"
+  },
+  "success": {
+    "foundFlights": "找到{count}个航班。",
+    "foundFlights_plural": "找到{count}个航班。",
+    "noFlightsFound": "搜索完成。未找到符合条件的航班。"
+  },
+  "notifications": {
+    "errorTitle": "Amadeus 错误",
+    "successTitle": "成功",
+    "dismiss": "关闭"
+  },
+  "language": "语言"
+}

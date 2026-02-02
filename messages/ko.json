@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "항공편 검색",
+    "subtitle": "최저가를 찾고 안심하고 예약하세요",
+    "themeLight": "라이트 모드로 전환",
+    "themeDark": "다크 모드로 전환"
+  },
+  "searchForm": {
+    "from": "출발지",
+    "to": "도착지",
+    "departure": "출발일",
+    "returnOptional": "귀국 (선택)",
+    "passengers": "승객 수",
+    "placeholderOrigin": "예: ICN",
+    "placeholderDest": "예: GMP",
+    "searchFlights": "항공편 검색",
+    "searching": "검색 중..."
+  },
+  "filters": {
+    "title": "필터",
+    "stops": "경유",
+    "priceRange": "가격대",
+    "airlines": "항공사",
+    "nonStop": "직항",
+    "oneStop": "1회 경유",
+    "twoStops": "2회 경유",
+    "min": "최소",
+    "max": "최대"
+  },
+  "subFilters": {
+    "sort": "정렬",
+    "duration": "소요 시간",
+    "time": "시간대",
+    "priceLowHigh": "가격: 낮은 순",
+    "priceHighLow": "가격: 높은 순",
+    "durationShortest": "소요 시간: 짧은 순",
+    "durationLongest": "소요 시간: 긴 순",
+    "departureEarliest": "출발: 빠른 순",
+    "departureLatest": "출발: 늦은 순",
+    "all": "전체",
+    "under2h": "2시간 미만",
+    "twoTo4h": "2–4시간",
+    "over4h": "4시간 초과",
+    "morning": "아침",
+    "afternoon": "오후",
+    "evening": "저녁",
+    "night": "밤"
+  },
+  "results": {
+    "title": "검색 결과",
+    "noFlightsMatch": "조건에 맞는 항공편이 없습니다.",
+    "tryAdjusting": "경유, 가격, 항공사를 조정해 보세요.",
+    "nothingFound": "검색 조건에 맞는 항공편이 없습니다.",
+    "tryDifferent": "다른 출발지, 도착지 또는 날짜를 선택하세요."
+  },
+  "flightCard": {
+    "perPerson": "1인당",
+    "viewDetails": "상세 보기 →",
+    "nonStop": "직항",
+    "stops": "{count}회 경유",
+    "stops_plural": "{count}회 경유"
+  },
+  "modal": {
+    "close": "닫기",
+    "departure": "출발",
+    "arrival": "도착",
+    "origin": "출발지",
+    "destination": "도착지",
+    "stopDetails": "경유 상세",
+    "thisFlightHas": "이 항공편은 {count}회 경유합니다. 목적지까지 {times}번 갈아타세요.",
+    "thisFlightHas_plural": "이 항공편은 {count}회 경유합니다. 목적지까지 {times}번 갈아타세요.",
+    "selectFlight": "이 항공편 선택",
+    "price": "가격",
+    "duration": "소요 시간",
+    "stops": "경유",
+    "airline": "항공사",
+    "layover": "경유"
+  },
+  "graph": {
+    "priceTrends": "가격 추이",
+    "flightOption": "항공편 옵션",
+    "price": "가격",
+    "option": "옵션"
+  },
+  "success": {
+    "foundFlights": "항공편 {count}개를 찾았습니다.",
+    "foundFlights_plural": "항공편 {count}개를 찾았습니다.",
+    "noFlightsFound": "검색 완료. 조건에 맞는 항공편이 없습니다."
+  },
+  "notifications": {
+    "errorTitle": "Amadeus 오류",
+    "successTitle": "성공",
+    "dismiss": "닫기"
+  },
+  "language": "언어"
+}

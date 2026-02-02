@@ -4,6 +4,7 @@ import { useState } from 'react'
 import DatePicker from 'react-datepicker'
 import 'react-datepicker/dist/react-datepicker.css'
 import { Search, Plane, Calendar, Users } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 import { SearchData } from '@/types'
 
 interface SearchFormProps {
@@ -12,6 +13,7 @@ interface SearchFormProps {
 }
 
 export default function SearchForm({ onSearch, loading = false }: SearchFormProps) {
+  const t = useTranslations('searchForm')
   const [origin, setOrigin] = useState('')
   const [destination, setDestination] = useState('')
   const [departureDate, setDepartureDate] = useState<Date | null>(new Date())
@@ -40,14 +42,14 @@ export default function SearchForm({ onSearch, loading = false }: SearchFormProp
     <form onSubmit={handleSubmit} className="rounded-2xl border border-slate-200/80 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 shadow-lg shadow-slate-200/50 dark:shadow-slate-900/50 sm:p-8 transition-all duration-300 hover:shadow-xl dark:hover:shadow-slate-900/60">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
         <div>
-          <label className={labelClass}>From</label>
+          <label className={labelClass}>{t('from')}</label>
           <div className="relative">
             <Plane className={iconClass} />
             <input
               type="text"
               value={origin}
               onChange={(e) => setOrigin(e.target.value)}
-              placeholder="e.g. JFK"
+              placeholder={t('placeholderOrigin')}
               className={inputClass}
               required
               style={{ minHeight: 48 }}
@@ -55,14 +57,14 @@ export default function SearchForm({ onSearch, loading = false }: SearchFormProp
           </div>
         </div>
         <div>
-          <label className={labelClass}>To</label>
+          <label className={labelClass}>{t('to')}</label>
           <div className="relative">
             <Plane className={iconClass} />
             <input
               type="text"
               value={destination}
               onChange={(e) => setDestination(e.target.value)}
-              placeholder="e.g. LAX"
+              placeholder={t('placeholderDest')}
               className={inputClass}
               required
               style={{ minHeight: 48 }}
@@ -70,7 +72,7 @@ export default function SearchForm({ onSearch, loading = false }: SearchFormProp
           </div>
         </div>
         <div>
-          <label className={labelClass}>Departure</label>
+          <label className={labelClass}>{t('departure')}</label>
           <div className="relative min-w-0">
             <Calendar className={iconClass} />
             <DatePicker
@@ -87,7 +89,7 @@ export default function SearchForm({ onSearch, loading = false }: SearchFormProp
           </div>
         </div>
         <div>
-          <label className={labelClass}>Return (optional)</label>
+          <label className={labelClass}>{t('returnOptional')}</label>
           <div className="relative min-w-0">
             <Calendar className={iconClass} />
             <DatePicker
@@ -104,7 +106,7 @@ export default function SearchForm({ onSearch, loading = false }: SearchFormProp
           </div>
         </div>
         <div>
-          <label className={labelClass}>Passengers</label>
+          <label className={labelClass}>{t('passengers')}</label>
           <div className="relative">
             <Users className={iconClass} />
             <select
@@ -126,7 +128,7 @@ export default function SearchForm({ onSearch, loading = false }: SearchFormProp
         className="group/btn mt-6 w-full rounded-xl bg-gradient-to-r from-sky-600 to-blue-600 dark:from-sky-500 dark:to-blue-600 py-3.5 px-6 font-semibold text-white shadow-lg shadow-sky-500/25 hover:from-sky-500 hover:to-blue-500 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100 flex items-center justify-center gap-2 transition-all duration-200"
       >
         <Search className="h-5 w-5 transition-transform duration-200 group-hover/btn:rotate-12" />
-        {loading ? 'Searching...' : 'Search Flights'}
+        {loading ? t('searching') : t('searchFlights')}
       </button>
     </form>
   )

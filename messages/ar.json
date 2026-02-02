@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "بحث عن رحلات",
+    "subtitle": "اعثر على أفضل الأسعار واحجز بثقة",
+    "themeLight": "التبديل إلى الوضع الفاتح",
+    "themeDark": "التبديل إلى الوضع الداكن"
+  },
+  "searchForm": {
+    "from": "من",
+    "to": "إلى",
+    "departure": "تاريخ المغادرة",
+    "returnOptional": "العودة (اختياري)",
+    "passengers": "المسافرون",
+    "placeholderOrigin": "مثال: DXB",
+    "placeholderDest": "مثال: CAI",
+    "searchFlights": "بحث عن رحلات",
+    "searching": "جاري البحث..."
+  },
+  "filters": {
+    "title": "الفلاتر",
+    "stops": "التوقف",
+    "priceRange": "نطاق السعر",
+    "airlines": "الخطوط الجوية",
+    "nonStop": "مباشر",
+    "oneStop": "توقف واحد",
+    "twoStops": "توقفان",
+    "min": "الحد الأدنى",
+    "max": "الحد الأقصى"
+  },
+  "subFilters": {
+    "sort": "ترتيب",
+    "duration": "المدة",
+    "time": "الوقت",
+    "priceLowHigh": "السعر: من الأقل للأعلى",
+    "priceHighLow": "السعر: من الأعلى للأقل",
+    "durationShortest": "المدة: الأقصر",
+    "durationLongest": "المدة: الأطول",
+    "departureEarliest": "المغادرة: الأبكر",
+    "departureLatest": "المغادرة: الأحدث",
+    "all": "الكل",
+    "under2h": "أقل من ساعتين",
+    "twoTo4h": "2–4 ساعات",
+    "over4h": "أكثر من 4 ساعات",
+    "morning": "صباحاً",
+    "afternoon": "بعد الظهر",
+    "evening": "مساءً",
+    "night": "ليلاً"
+  },
+  "results": {
+    "title": "النتائج",
+    "noFlightsMatch": "لا توجد رحلات تطابق الفلاتر.",
+    "tryAdjusting": "غيّر التوقف أو السعر أو الخطوط.",
+    "nothingFound": "لا توجد نتائج للبيانات المدخلة.",
+    "tryDifferent": "جرّب مكان مغادرة أو وصول أو تواريخ أخرى."
+  },
+  "flightCard": {
+    "perPerson": "للشخص",
+    "viewDetails": "عرض التفاصيل ←",
+    "nonStop": "مباشر",
+    "stops": "توقف {count}",
+    "stops_plural": "توقف {count}"
+  },
+  "modal": {
+    "close": "إغلاق",
+    "departure": "المغادرة",
+    "arrival": "الوصول",
+    "origin": "المغادرة",
+    "destination": "الوجهة",
+    "stopDetails": "تفاصيل التوقف",
+    "thisFlightHas": "هذه الرحلة لها {count} توقف. ستغيّر الطائرة {times}.",
+    "thisFlightHas_plural": "هذه الرحلة لها {count} توقف. ستغيّر الطائرة {times}.",
+    "selectFlight": "اختر هذه الرحلة",
+    "price": "السعر",
+    "duration": "المدة",
+    "stops": "التوقف",
+    "airline": "الخطوط الجوية",
+    "layover": "توقف"
+  },
+  "graph": {
+    "priceTrends": "اتجاهات الأسعار",
+    "flightOption": "خيار الرحلة",
+    "price": "السعر",
+    "option": "خيار"
+  },
+  "success": {
+    "foundFlights": "تم العثور على رحلة واحدة.",
+    "foundFlights_plural": "تم العثور على {count} رحلات.",
+    "noFlightsFound": "اكتمل البحث. لم يتم العثور على رحلات."
+  },
+  "notifications": {
+    "errorTitle": "خطأ Amadeus",
+    "successTitle": "نجاح",
+    "dismiss": "إغلاق"
+  },
+  "language": "اللغة"
+}

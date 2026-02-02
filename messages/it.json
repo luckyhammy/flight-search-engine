@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "Ricerca voli",
+    "subtitle": "Trova le migliori tariffe e prenota con fiducia",
+    "themeLight": "Passa alla modalità chiara",
+    "themeDark": "Passa alla modalità scura"
+  },
+  "searchForm": {
+    "from": "Partenza",
+    "to": "Arrivo",
+    "departure": "Data partenza",
+    "returnOptional": "Ritorno (opzionale)",
+    "passengers": "Passeggeri",
+    "placeholderOrigin": "es. FCO",
+    "placeholderDest": "es. MXP",
+    "searchFlights": "Cerca voli",
+    "searching": "Ricerca..."
+  },
+  "filters": {
+    "title": "Filtri",
+    "stops": "Scali",
+    "priceRange": "Fascia di prezzo",
+    "airlines": "Compagnie aeree",
+    "nonStop": "Diretto",
+    "oneStop": "1 scalo",
+    "twoStops": "2 scali",
+    "min": "Min",
+    "max": "Max"
+  },
+  "subFilters": {
+    "sort": "Ordina",
+    "duration": "Durata",
+    "time": "Orario",
+    "priceLowHigh": "Prezzo: crescente",
+    "priceHighLow": "Prezzo: decrescente",
+    "durationShortest": "Durata: più breve",
+    "durationLongest": "Durata: più lunga",
+    "departureEarliest": "Partenza: più presto",
+    "departureLatest": "Partenza: più tardi",
+    "all": "Tutti",
+    "under2h": "Sotto 2h",
+    "twoTo4h": "2–4h",
+    "over4h": "Oltre 4h",
+    "morning": "Mattina",
+    "afternoon": "Pomeriggio",
+    "evening": "Sera",
+    "night": "Notte"
+  },
+  "results": {
+    "title": "Risultati",
+    "noFlightsMatch": "Nessun volo corrisponde ai filtri.",
+    "tryAdjusting": "Modifica scali, prezzo o compagnie.",
+    "nothingFound": "Nessun risultato per i dati inseriti.",
+    "tryDifferent": "Prova altra partenza, destinazione o date."
+  },
+  "flightCard": {
+    "perPerson": "a persona",
+    "viewDetails": "Vedi dettagli →",
+    "nonStop": "Diretto",
+    "stops": "{count} scalo",
+    "stops_plural": "{count} scali"
+  },
+  "modal": {
+    "close": "Chiudi",
+    "departure": "Partenza",
+    "arrival": "Arrivo",
+    "origin": "Partenza",
+    "destination": "Destinazione",
+    "stopDetails": "Dettagli scali",
+    "thisFlightHas": "Questo volo ha {count} scalo. Cambierai aereo {times}.",
+    "thisFlightHas_plural": "Questo volo ha {count} scali. Cambierai aereo {times}.",
+    "selectFlight": "Seleziona questo volo",
+    "price": "Prezzo",
+    "duration": "Durata",
+    "stops": "Scali",
+    "airline": "Compagnia aerea",
+    "layover": "Scalo"
+  },
+  "graph": {
+    "priceTrends": "Andamento prezzi",
+    "flightOption": "Opzione volo",
+    "price": "Prezzo",
+    "option": "Opzione"
+  },
+  "success": {
+    "foundFlights": "Trovato {count} volo.",
+    "foundFlights_plural": "Trovati {count} voli.",
+    "noFlightsFound": "Ricerca completata. Nessun volo trovato."
+  },
+  "notifications": {
+    "errorTitle": "Errore Amadeus",
+    "successTitle": "Successo",
+    "dismiss": "Chiudi"
+  },
+  "language": "Lingua"
+}

@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "Vlucht zoeken",
+    "subtitle": "Vind de beste tarieven en boek met vertrouwen",
+    "themeLight": "Schakel naar licht modus",
+    "themeDark": "Schakel naar donkere modus"
+  },
+  "searchForm": {
+    "from": "Van",
+    "to": "Naar",
+    "departure": "Vertrek",
+    "returnOptional": "Retour (optioneel)",
+    "passengers": "Passagiers",
+    "placeholderOrigin": "bijv. AMS",
+    "placeholderDest": "bijv. BCN",
+    "searchFlights": "Vluchten zoeken",
+    "searching": "Zoeken..."
+  },
+  "filters": {
+    "title": "Filters",
+    "stops": "Stops",
+    "priceRange": "Prijsbereik",
+    "airlines": "Luchtvaartmaatschappijen",
+    "nonStop": "Direct",
+    "oneStop": "1 stop",
+    "twoStops": "2 stops",
+    "min": "Min",
+    "max": "Max"
+  },
+  "subFilters": {
+    "sort": "Sorteren",
+    "duration": "Duur",
+    "time": "Tijd",
+    "priceLowHigh": "Prijs: Laag → Hoog",
+    "priceHighLow": "Prijs: Hoog → Laag",
+    "durationShortest": "Duur: Kortste",
+    "durationLongest": "Duur: Langste",
+    "departureEarliest": "Vertrek: Vroegste",
+    "departureLatest": "Vertrek: Laatste",
+    "all": "Alle",
+    "under2h": "Onder 2u",
+    "twoTo4h": "2–4u",
+    "over4h": "Meer dan 4u",
+    "morning": "Ochtend",
+    "afternoon": "Middag",
+    "evening": "Avond",
+    "night": "Nacht"
+  },
+  "results": {
+    "title": "Resultaten",
+    "noFlightsMatch": "Geen vluchten voldoen aan uw filters.",
+    "tryAdjusting": "Pas stops, prijsbereik of luchtvaartmaatschappijen aan.",
+    "nothingFound": "Niets met uw invoer.",
+    "tryDifferent": "Probeer andere vertrek-, bestemming- of datums."
+  },
+  "flightCard": {
+    "perPerson": "per persoon",
+    "viewDetails": "Details bekijken →",
+    "nonStop": "Direct",
+    "stops": "{count} stop",
+    "stops_plural": "{count} stops"
+  },
+  "modal": {
+    "close": "Sluiten",
+    "departure": "Vertrek",
+    "arrival": "Aankomst",
+    "origin": "Vertrek",
+    "destination": "Bestemming",
+    "stopDetails": "Stopdetails",
+    "thisFlightHas": "Deze vlucht heeft {count} stop. U wisselt {times} van vliegtuig voor aankomst.",
+    "thisFlightHas_plural": "Deze vlucht heeft {count} stops. U wisselt {times} van vliegtuig voor aankomst.",
+    "selectFlight": "Selecteer deze vlucht",
+    "price": "Prijs",
+    "duration": "Duur",
+    "stops": "Stops",
+    "airline": "Luchtvaartmaatschappij",
+    "layover": "Overstap"
+  },
+  "graph": {
+    "priceTrends": "Prijsontwikkeling",
+    "flightOption": "Vluchtoptie",
+    "price": "Prijs",
+    "option": "Optie"
+  },
+  "success": {
+    "foundFlights": "{count} vlucht gevonden.",
+    "foundFlights_plural": "{count} vluchten gevonden.",
+    "noFlightsFound": "Zoekopdracht voltooid. Geen vluchten gevonden."
+  },
+  "notifications": {
+    "errorTitle": "Amadeus-fout",
+    "successTitle": "Succes",
+    "dismiss": "Sluiten"
+  },
+  "language": "Taal"
+}

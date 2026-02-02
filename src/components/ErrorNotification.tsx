@@ -2,6 +2,7 @@
 
 import { useEffect } from 'react'
 import { AlertCircle, X } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 
 interface ErrorNotificationProps {
   message: string
@@ -10,10 +11,11 @@ interface ErrorNotificationProps {
 }
 
 export default function ErrorNotification({ message, onDismiss, autoHideMs = 6000 }: ErrorNotificationProps) {
+  const t = useTranslations('notifications')
   useEffect(() => {
     if (autoHideMs <= 0) return
-    const t = setTimeout(onDismiss, autoHideMs)
-    return () => clearTimeout(t)
+    const id = setTimeout(onDismiss, autoHideMs)
+    return () => clearTimeout(id)
   }, [onDismiss, autoHideMs])
 
   return (
@@ -25,14 +27,14 @@ export default function ErrorNotification({ message, onDismiss, autoHideMs = 600
         <AlertCircle className="h-5 w-5" aria-hidden />
       </span>
       <div className="min-w-0 flex-1 pt-0.5">
-        <p className="text-sm font-semibold text-red-800 dark:text-red-200">Amadeus Error</p>
+        <p className="text-sm font-semibold text-red-800 dark:text-red-200">{t('errorTitle')}</p>
         <p className="mt-1 text-sm text-red-700 dark:text-red-300">{message}</p>
       </div>
       <button
         type="button"
         onClick={onDismiss}
         className="shrink-0 rounded-lg p-1.5 text-red-600 dark:text-red-400 hover:bg-red-200/50 dark:hover:bg-red-900/50 transition-colors"
-        aria-label="Dismiss"
+        aria-label={t('dismiss')}
       >
         <X className="h-4 w-4" />
       </button>

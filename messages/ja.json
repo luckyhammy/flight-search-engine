@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "フライト検索",
+    "subtitle": "最安値を見つけて安心して予約",
+    "themeLight": "ライトモードに切り替え",
+    "themeDark": "ダークモードに切り替え"
+  },
+  "searchForm": {
+    "from": "出発地",
+    "to": "到着地",
+    "departure": "出発日",
+    "returnOptional": "帰路（任意）",
+    "passengers": "乗客数",
+    "placeholderOrigin": "例：NRT",
+    "placeholderDest": "例：KIX",
+    "searchFlights": "フライトを検索",
+    "searching": "検索中..."
+  },
+  "filters": {
+    "title": "フィルター",
+    "stops": "経由地",
+    "priceRange": "価格帯",
+    "airlines": "航空会社",
+    "nonStop": "直行便",
+    "oneStop": "1経由",
+    "twoStops": "2経由",
+    "min": "最小",
+    "max": "最大"
+  },
+  "subFilters": {
+    "sort": "並び替え",
+    "duration": "所要時間",
+    "time": "時間帯",
+    "priceLowHigh": "価格：安い順",
+    "priceHighLow": "価格：高い順",
+    "durationShortest": "所要時間：短い順",
+    "durationLongest": "所要時間：長い順",
+    "departureEarliest": "出発：早い順",
+    "departureLatest": "出発：遅い順",
+    "all": "すべて",
+    "under2h": "2時間未満",
+    "twoTo4h": "2～4時間",
+    "over4h": "4時間以上",
+    "morning": "朝",
+    "afternoon": "午後",
+    "evening": "夕方",
+    "night": "夜"
+  },
+  "results": {
+    "title": "検索結果",
+    "noFlightsMatch": "条件に合うフライトはありません。",
+    "tryAdjusting": "経由地・価格・航空会社を変更してください。",
+    "nothingFound": "条件に一致するフライトがありません。",
+    "tryDifferent": "出発地・目的地・日付を変更してください。"
+  },
+  "flightCard": {
+    "perPerson": "1人あたり",
+    "viewDetails": "詳細を見る →",
+    "nonStop": "直行便",
+    "stops": "{count}経由",
+    "stops_plural": "{count}経由"
+  },
+  "modal": {
+    "close": "閉じる",
+    "departure": "出発",
+    "arrival": "到着",
+    "origin": "出発地",
+    "destination": "到着地",
+    "stopDetails": "経由の詳細",
+    "thisFlightHas": "この便は{count}経由です。目的地まで{times}乗り継ぎます。",
+    "thisFlightHas_plural": "この便は{count}経由です。目的地まで{times}乗り継ぎます。",
+    "selectFlight": "この便を選択",
+    "price": "価格",
+    "duration": "所要時間",
+    "stops": "経由",
+    "airline": "航空会社",
+    "layover": "乗り継ぎ"
+  },
+  "graph": {
+    "priceTrends": "価格の推移",
+    "flightOption": "フライト案",
+    "price": "価格",
+    "option": "案"
+  },
+  "success": {
+    "foundFlights": "{count}便が見つかりました。",
+    "foundFlights_plural": "{count}便が見つかりました。",
+    "noFlightsFound": "検索完了。条件に合うフライトはありませんでした。"
+  },
+  "notifications": {
+    "errorTitle": "Amadeusエラー",
+    "successTitle": "成功",
+    "dismiss": "閉じる"
+  },
+  "language": "言語"
+}

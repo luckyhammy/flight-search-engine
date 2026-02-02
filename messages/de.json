@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "Flugsuche",
+    "subtitle": "Finden Sie die besten Preise und buchen Sie mit Vertrauen",
+    "themeLight": "Zum Hellmodus wechseln",
+    "themeDark": "Zum Dunkelmodus wechseln"
+  },
+  "searchForm": {
+    "from": "Von",
+    "to": "Nach",
+    "departure": "Abflug",
+    "returnOptional": "Rückflug (optional)",
+    "passengers": "Passagiere",
+    "placeholderOrigin": "z.B. FRA",
+    "placeholderDest": "z.B. MUC",
+    "searchFlights": "Flüge suchen",
+    "searching": "Suche..."
+  },
+  "filters": {
+    "title": "Filter",
+    "stops": "Stopps",
+    "priceRange": "Preisbereich",
+    "airlines": "Fluggesellschaften",
+    "nonStop": "Direktflug",
+    "oneStop": "1 Stopp",
+    "twoStops": "2 Stopps",
+    "min": "Min",
+    "max": "Max"
+  },
+  "subFilters": {
+    "sort": "Sortieren",
+    "duration": "Dauer",
+    "time": "Uhrzeit",
+    "priceLowHigh": "Preis: aufsteigend",
+    "priceHighLow": "Preis: absteigend",
+    "durationShortest": "Dauer: kürzeste",
+    "durationLongest": "Dauer: längste",
+    "departureEarliest": "Abflug: früheste",
+    "departureLatest": "Abflug: späteste",
+    "all": "Alle",
+    "under2h": "Unter 2h",
+    "twoTo4h": "2–4h",
+    "over4h": "Über 4h",
+    "morning": "Morgen",
+    "afternoon": "Nachmittag",
+    "evening": "Abend",
+    "night": "Nacht"
+  },
+  "results": {
+    "title": "Ergebnisse",
+    "noFlightsMatch": "Keine Flüge entsprechen den Filtern.",
+    "tryAdjusting": "Stopps, Preis oder Fluggesellschaften anpassen.",
+    "nothingFound": "Nichts mit Ihren Eingaben gefunden.",
+    "tryDifferent": "Anderen Abflug, Ziel oder Datum wählen."
+  },
+  "flightCard": {
+    "perPerson": "pro Person",
+    "viewDetails": "Details anzeigen →",
+    "nonStop": "Direktflug",
+    "stops": "{count} Stopp",
+    "stops_plural": "{count} Stopps"
+  },
+  "modal": {
+    "close": "Schließen",
+    "departure": "Abflug",
+    "arrival": "Ankunft",
+    "origin": "Abflugort",
+    "destination": "Zielort",
+    "stopDetails": "Stopp-Details",
+    "thisFlightHas": "Dieser Flug hat {count} Stopp. Sie wechseln {times} das Flugzeug.",
+    "thisFlightHas_plural": "Dieser Flug hat {count} Stopps. Sie wechseln {times} das Flugzeug.",
+    "selectFlight": "Diesen Flug wählen",
+    "price": "Preis",
+    "duration": "Dauer",
+    "stops": "Stopps",
+    "airline": "Fluggesellschaft",
+    "layover": "Zwischenstopp"
+  },
+  "graph": {
+    "priceTrends": "Preisentwicklung",
+    "flightOption": "Flugoption",
+    "price": "Preis",
+    "option": "Option"
+  },
+  "success": {
+    "foundFlights": "{count} Flug gefunden.",
+    "foundFlights_plural": "{count} Flüge gefunden.",
+    "noFlightsFound": "Suche abgeschlossen. Keine Flüge gefunden."
+  },
+  "notifications": {
+    "errorTitle": "Amadeus-Fehler",
+    "successTitle": "Erfolg",
+    "dismiss": "Schließen"
+  },
+  "language": "Sprache"
+}

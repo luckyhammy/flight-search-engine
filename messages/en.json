@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "Flight Search",
+    "subtitle": "Find the best fares and book with confidence",
+    "themeLight": "Switch to light mode",
+    "themeDark": "Switch to dark mode"
+  },
+  "searchForm": {
+    "from": "From",
+    "to": "To",
+    "departure": "Departure",
+    "returnOptional": "Return (optional)",
+    "passengers": "Passengers",
+    "placeholderOrigin": "e.g. JFK",
+    "placeholderDest": "e.g. LAX",
+    "searchFlights": "Search Flights",
+    "searching": "Searching..."
+  },
+  "filters": {
+    "title": "Filters",
+    "stops": "Stops",
+    "priceRange": "Price range",
+    "airlines": "Airlines",
+    "nonStop": "Non-stop",
+    "oneStop": "1 stop",
+    "twoStops": "2 stops",
+    "min": "Min",
+    "max": "Max"
+  },
+  "subFilters": {
+    "sort": "Sort",
+    "duration": "Duration",
+    "time": "Time",
+    "priceLowHigh": "Price: Low → High",
+    "priceHighLow": "Price: High → Low",
+    "durationShortest": "Duration: Shortest",
+    "durationLongest": "Duration: Longest",
+    "departureEarliest": "Departure: Earliest",
+    "departureLatest": "Departure: Latest",
+    "all": "All",
+    "under2h": "Under 2h",
+    "twoTo4h": "2–4h",
+    "over4h": "Over 4h",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "night": "Night"
+  },
+  "results": {
+    "title": "Results",
+    "noFlightsMatch": "No flights match your filters.",
+    "tryAdjusting": "Try adjusting stops, price range, or airlines.",
+    "nothingFound": "Nothing with your input datas.",
+    "tryDifferent": "Try different origin, destination, or dates."
+  },
+  "flightCard": {
+    "perPerson": "per person",
+    "viewDetails": "View details →",
+    "nonStop": "Non-stop",
+    "stops": "{count} stop",
+    "stops_plural": "{count} stops"
+  },
+  "modal": {
+    "close": "Close",
+    "departure": "Departure",
+    "arrival": "Arrival",
+    "origin": "Origin",
+    "destination": "Destination",
+    "stopDetails": "Stop details",
+    "thisFlightHas": "This flight has {count} stop (layover). You will change planes {times} before reaching your destination.",
+    "thisFlightHas_plural": "This flight has {count} stops (layovers). You will change planes {times} before reaching your destination.",
+    "selectFlight": "Select this flight",
+    "price": "Price",
+    "duration": "Duration",
+    "stops": "Stops",
+    "airline": "Airline",
+    "layover": "Layover"
+  },
+  "graph": {
+    "priceTrends": "Price trends",
+    "flightOption": "Flight option",
+    "price": "Price",
+    "option": "Option"
+  },
+  "success": {
+    "foundFlights": "Found {count} flight.",
+    "foundFlights_plural": "Found {count} flights.",
+    "noFlightsFound": "Search completed. No flights found for your criteria."
+  },
+  "notifications": {
+    "errorTitle": "Amadeus Error",
+    "successTitle": "Success",
+    "dismiss": "Dismiss"
+  },
+  "language": "Language"
+}

@@ -1,0 +1,96 @@
+{
+  "header": {
+    "title": "Поиск рейсов",
+    "subtitle": "Найдите лучшие цены и бронируйте с уверенностью",
+    "themeLight": "Переключить на светлую тему",
+    "themeDark": "Переключить на тёмную тему"
+  },
+  "searchForm": {
+    "from": "Откуда",
+    "to": "Куда",
+    "departure": "Дата вылета",
+    "returnOptional": "Обратно (необязательно)",
+    "passengers": "Пассажиры",
+    "placeholderOrigin": "напр. SVO",
+    "placeholderDest": "напр. LED",
+    "searchFlights": "Искать рейсы",
+    "searching": "Поиск..."
+  },
+  "filters": {
+    "title": "Фильтры",
+    "stops": "Пересадки",
+    "priceRange": "Ценовой диапазон",
+    "airlines": "Авиакомпании",
+    "nonStop": "Прямой рейс",
+    "oneStop": "1 пересадка",
+    "twoStops": "2 пересадки",
+    "min": "Мин",
+    "max": "Макс"
+  },
+  "subFilters": {
+    "sort": "Сортировка",
+    "duration": "Время в пути",
+    "time": "Время",
+    "priceLowHigh": "Цена: по возрастанию",
+    "priceHighLow": "Цена: по убыванию",
+    "durationShortest": "Время: кратчайшее",
+    "durationLongest": "Время: наибольшее",
+    "departureEarliest": "Вылет: ранний",
+    "departureLatest": "Вылет: поздний",
+    "all": "Все",
+    "under2h": "До 2 ч",
+    "twoTo4h": "2–4 ч",
+    "over4h": "Более 4 ч",
+    "morning": "Утро",
+    "afternoon": "День",
+    "evening": "Вечер",
+    "night": "Ночь"
+  },
+  "results": {
+    "title": "Результаты",
+    "noFlightsMatch": "Нет рейсов по выбранным фильтрам.",
+    "tryAdjusting": "Измените пересадки, цену или авиакомпании.",
+    "nothingFound": "По вашему запросу ничего не найдено.",
+    "tryDifferent": "Попробуйте другие пункты вылета, назначения или даты."
+  },
+  "flightCard": {
+    "perPerson": "с человека",
+    "viewDetails": "Подробнее →",
+    "nonStop": "Прямой рейс",
+    "stops": "{count} пересадка",
+    "stops_plural": "{count} пересадки"
+  },
+  "modal": {
+    "close": "Закрыть",
+    "departure": "Вылет",
+    "arrival": "Прилёт",
+    "origin": "Откуда",
+    "destination": "Куда",
+    "stopDetails": "Детали пересадок",
+    "thisFlightHas": "В этом рейсе {count} пересадка. Вы смените рейс {times}.",
+    "thisFlightHas_plural": "В этом рейсе {count} пересадки. Вы смените рейс {times}.",
+    "selectFlight": "Выбрать этот рейс",
+    "price": "Цена",
+    "duration": "Время в пути",
+    "stops": "Пересадки",
+    "airline": "Авиакомпания",
+    "layover": "Пересадка"
+  },
+  "graph": {
+    "priceTrends": "Динамика цен",
+    "flightOption": "Вариант рейса",
+    "price": "Цена",
+    "option": "Вариант"
+  },
+  "success": {
+    "foundFlights": "Найден {count} рейс.",
+    "foundFlights_plural": "Найдено {count} рейсов.",
+    "noFlightsFound": "Поиск завершён. Рейсов не найдено."
+  },
+  "notifications": {
+    "errorTitle": "Ошибка Amadeus",
+    "successTitle": "Успех",
+    "dismiss": "Закрыть"
+  },
+  "language": "Язык"
+}
